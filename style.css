@@ -1514,6 +1514,15 @@ section {
     margin: 0 auto 36px;
   }
 
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: block;
+    z-index: 1; /* Place above the image but under the linear gradient */
+  }
+
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
   }
