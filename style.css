@@ -1489,6 +1489,10 @@ section {
     right: 0;
   }
 
+  .nav-logo {
+    margin-top: 12px;
+  }
+
   .nav-links a {
     font-size: 1.1rem;
   }
